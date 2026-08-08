@@ -1,2 +1,3 @@
-# py-num-guesser
-A simple and interactive Number Guessing Game built using Python.
+#python projects
+
+A simple and interactive Number Game built using Python.
